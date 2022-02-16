@@ -18,8 +18,6 @@
 ## `boards`
 
 
-## `favorites
-
 
 ## `tables`
 
