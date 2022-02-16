@@ -10,7 +10,7 @@
 | session_token   | string      | not null, unique, indexed      |
 | created_at      | timestamp   | not null                       |
 | updated_at      | timestamp   | not null                       |
-- users have many-to-many relationships with `workspaces`, `boards`, `items`, `updates`
+- `users` have many-to-many relationships with `workspaces`, `boards`, `items`, `updates`
 
 ## `workspaces`
 
