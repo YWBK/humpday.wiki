@@ -1,6 +1,13 @@
 # MVP List
 ## 1. Hosting on Heroku (0.5 days)
 ## 2. Splash/Authentication (2 days)
+- Landing page from navigating to the root route will differ between logged in and logged out users
+- Users can sign up for new accounts, sign in to existing accounts, and log out from the current user
+- Users can use a demo login with full access to the site rather than creating a new account
+- When signing up, users will be asked to provide information to populate their profile (avatar and bio) that can be edited at a later time
+- If an invalid input is provided at any point in the sign up or log in process, appropriate error messages will be displayed. These will be cleared on navigating away from the form's page.
+- Users cannot use certain features without logging in (creating or deleting chirps, replies, likes, and follows, editing their own chirps and replies, feed of followed users)
+- Users can make searches and view an "explore" page, individual user profiles, and specific chirps without logging in.
 ## 3. Workspaces & Boards (1.5 days)
 - The workspace navbar can be expanded and collapsed using a expand/collapse button
 - When expanded, the navbar has a dropdown menu of User's workspaces; the current workspace is selected
@@ -21,39 +28,19 @@
         - User can click the name to rename the board
     - An unselected star the User can use to favorite a board
     - A Main Table
-        - The Main Table contains 2 groups named 'Group Title', each with multiple items named 'Item n'
-        - The first group has 3 items and the second group has 2 items.
-        - Item 1 is assigned to User and has a status of Working On It and a due date of creation date + 2 days
-        - Item 2 has a status of Done with a due date of creation date
-        - Item 3 has a due date of creation date + 1 day
-        - Item 4 has a due date of creation date
-        - Item 5 has a due date of creation date + 2 days
 - User can add views to the board
-## 4. Tables (2.5 days)
-- 
-## 5. Groups (0.5 days) 
-## 6. Items (2.5 days)
-- Each item has its own page
-    - The page opens on top of the board
-    - While the page is open, users can still use the board
-    - Items have 3 default views:
-        - Updates
-            - Users can write updates on item pages
-            - Users can like and reply to updates
-        - Files
-        - Activity Log
-            - Changes to Item columns are logged here
-            - Item updates are not logged here
-- Items always have the following columns:
-    - Selection box
-        - User may select at multiple items
-        - Ctrl + click is an alternative way for users to select items
-        - Selected items can be duplicated, with or without their updates, deleted, or moved to group or board
-    - Item name
-        - Clicking on name allows for renaming of item
-    - Conversation
-        - Clicking on conversation opens the item page's Updates view.
-- Items have 3 default columns that can be deleted:
+## 4. Tables & Groups (2 day)
+- At the top of the table there is an Add button where User can add item, column, or group
+- The default table headers are:
+    - Group Title, containing the following required fields:
+        - Selection box
+            - User may select multiple items by selecting multiple boxes
+            - Alternatively, User may use Ctrl + Click anywhere on a item to select it
+            - Selected items can be duplicated (with or without their updates), deleted, or moved to another group or board
+        - Item name
+            - Clicking on the name allows User to rename the item
+        - Conversation
+            - Clicking on conversation opens the item page's Updates view
     - Person
         - Clicking here opens a search bar to find other users by names, roles, or teams
         - Users may also choose to invite a new member by email
@@ -66,10 +53,67 @@
         - Working on it (orange)
         - Stuck (red)
         - Done (green)
-- Columns can be added to items
+- The default Main Table contains:
+        - Two groups, both named 'Group Title', each with multiple items named 'Item n'
+        - The first group has 3 items and the second group has 2 items.
+        - Item 1 is assigned to its creator User and has a status of Working On It and a due date of creation date + 2 days
+        - Item 2 has a status of Done with a due date of creation date
+        - Item 3 has a due date of creation date + 1 day
+        - Item 4 has a due date of creation date
+        - Item 5 has a due date of creation date + 2 days
+- All table column widths can be resized by clicking and dragging the header
+- Excluding the required fields, each header includes a column options button allowing User to:
+    - Collapse column
+    - Duplicate column 
+        - Duplicate column
+        - Duplicate column and values
+    - Add column to the right
+    - Change column type
+    - Delete
+- Excluding the required fields, headers can be clicked and dragged to reposition columns
+- At the end of all the headers, there is a Add Column button
+- The group has a title that can be clicked to rename the group
+- To the left of the group title, there is a collapse/expand group button
+- To the left of the collapse/expand group button, there is a group options button allowing User to:
+    - Collapse group
+    - Collapse all groups
+    - Select all items
+    - Add group
+    - Duplicate group
+        - Duplicate items
+        - Duplicate items and updates
+    - Move to board
+    - Rename group
+    - Change group color
+    - Delete
+- To the right of the group title, there are all of the table headers
+    - The headers do not belong to the group, but rather to the table
+    - Therefore, a change to a header from one group will affect all the same headers in the other groups
+- At the end of all the groups, there is a Add new group button
+## 5. Items (2 days) 
+- Each item has its own page
+    - The page opens on top of the board
+    - While the page is open, users can still use the board
+    - Item pages have 3 default views:
+        - Updates
+            - User can write updates on item pages
+            - User can like and reply to updates
+        - Files
+            - User can Add file
+            - User can Search for files
+            - User can Download file
+        - Activity Log
+            - Changes to Item columns are logged here
+            - Item updates are not logged here, because they are in the Updates view
 - Items can be clicked and dragged to reposition within a group or to a different group
-- Column headers can be clicked and dragged to resize column width
-- 
+- At the end of all the items, there is a Add item button
+## 6. Tables Search, Person Filter, Advanced Filter & Sort (1.5 days)
+- Search bar allows User can search for group or item by key terms
+- Person filter lists all users by icon and allows User to filter by person by clicking
+- Advanced Filter gives User more options to filter by
+    - User can apply one or more filters
+    - Each filter provides User with 3 dropdown menus to select from: Column, Condition, Value
+- Sort allows user to sort by one or more columns in ascending or descending order
 ## 7. Production README (0.5 days)
 ## Bonuses
 - Chart View
