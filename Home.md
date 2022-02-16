@@ -4,5 +4,8 @@ Welcome to the humpday wiki!
 
 [Humpday Heroku]() {this link doesn't work yet}
 
-+ [MVP List](mvp-list){:target="_blank"}
-+ [Schema](schema){:target="_blank"}
++ [MVP List](mvp-list)
++ [Schema](database-schema)
++ [Sample State](sample-state)
++ [Frontend Routes and Components](frontend-routes-and-components)
++ [Backend Routes](backend-routes)
