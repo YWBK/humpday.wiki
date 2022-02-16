@@ -54,13 +54,13 @@
         - Stuck (red)
         - Done (green)
 - The default Main Table contains:
-        - Two groups, both named 'Group Title', each with multiple items named 'Item n'
-        - The first group has 3 items and the second group has 2 items.
-        - Item 1 is assigned to its creator User and has a status of Working On It and a due date of creation date + 2 days
-        - Item 2 has a status of Done with a due date of creation date
-        - Item 3 has a due date of creation date + 1 day
-        - Item 4 has a due date of creation date
-        - Item 5 has a due date of creation date + 2 days
+    - Two groups, both named 'Group Title', each with multiple items named 'Item n'
+    - The first group has 3 items and the second group has 2 item
+    - Item 1 is assigned to its creator User and has a status of Working On It and a due date of creation date + 2 days
+    - Item 2 has a status of Done with a due date of creation date
+    - Item 3 has a due date of creation date + 1 day
+    - Item 4 has a due date of creation date
+    - Item 5 has a due date of creation date + 2 days
 - All table column widths can be resized by clicking and dragging the header
 - Excluding the required fields, each header includes a column options button allowing User to:
     - Collapse column
