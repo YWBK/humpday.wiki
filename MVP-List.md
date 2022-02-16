@@ -2,6 +2,33 @@
 ## 1. Hosting on Heroku (0.5 days)
 ## 2. Splash/Authentication (2 days)
 ## 3. Workspaces & Boards (1.5 days)
+- The workspace navbar can be expanded and collapsed using a expand/collapse button
+- When expanded, the navbar has a dropdown menu of User's workspaces; the current workspace is selected
+- The dropdown includes:
+    - search bar
+    - favorites section
+    - list of all of User's workspaces
+    - Add workspace button
+    - Browse all link that expands the navbar to cover the full page
+- Below the dropdown, are three list items
+    - Add - User can add a new board
+    - Filters - User can filter the workspace's boards by privacy (Main, Private, or Sharable)
+    - Search - User can search for a board by name
+- Further below are a list of the workspace's boards
+- User can select a board to open its show page
+- By default, the board show page contains:
+    - Board name
+        - User can click the name to rename the board
+    - An unselected star the User can use to favorite a board
+    - A Main Table
+        - The Main Table contains 2 groups named 'Group Title', each with multiple items named 'Item n'
+        - The first group has 3 items and the second group has 2 items.
+        - Item 1 is assigned to User and has a status of Working On It and a due date of creation date + 2 days
+        - Item 2 has a status of Done with a due date of creation date
+        - Item 3 has a due date of creation date + 1 day
+        - Item 4 has a due date of creation date
+        - Item 5 has a due date of creation date + 2 days
+- User can add views to the board
 ## 4. Tables (2.5 days)
 - 
 ## 5. Groups (0.5 days) 
