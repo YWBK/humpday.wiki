@@ -29,7 +29,7 @@
     - An unselected star the User can use to favorite a board
     - A Main Table
 - User can add views to the board
-## 4. Tables & Groups (2 days)
+## 4. Tables & Groups (3 days)
 - At the top of the table there is an Add button where User can add item, column, or group
 - The default table headers are:
     - Group Title, containing the following required fields:
@@ -90,8 +90,21 @@
     - The headers do not belong to the group, but rather to the table
     - Therefore, a change to a header from one group will affect all the same headers in the other groups
 - At the end of all the groups, there is a Add new group button
-## 5. Items (2 days) 
-- Each item has its own page
+## 5. Items (1 day) 
+- Items can be clicked and dragged to reposition within a group or to a different group
+- Items have fields according to the table headers
+- At the end of all the items, there is a Add item button
+## 6. Tables Search, Person Filter, Advanced Filter & Sort (1 day)
+- Search bar allows User can search for group or item by key terms
+- Person filter lists all users by icon and allows User to filter by person by clicking
+- Advanced Filter gives User more options to filter by
+    - User can apply one or more filters
+    - Each filter provides User with 3 dropdown menus to select from: Column, Condition, Value
+- Sort allows user to sort by one or more columns in ascending or descending order
+## 7. Production README (0.5 days)
+## Bonuses
+- Item Show Page
+    - Each item has its own page
     - The page opens on top of the board
     - While the page is open, users can still use the board
     - Item pages have 3 default views:
@@ -105,17 +118,6 @@
         - Activity Log
             - Changes to Item columns are logged here
             - Item updates are not logged here, because they are in the Updates view
-- Items can be clicked and dragged to reposition within a group or to a different group
-- At the end of all the items, there is a Add item button
-## 6. Tables Search, Person Filter, Advanced Filter & Sort (1 day)
-- Search bar allows User can search for group or item by key terms
-- Person filter lists all users by icon and allows User to filter by person by clicking
-- Advanced Filter gives User more options to filter by
-    - User can apply one or more filters
-    - Each filter provides User with 3 dropdown menus to select from: Column, Condition, Value
-- Sort allows user to sort by one or more columns in ascending or descending order
-## 7. Production README (0.5 days)
-## Bonuses
 - Chart View
     - A bar graph where the x and y axes are status and count, respectively
 - Kanban View
