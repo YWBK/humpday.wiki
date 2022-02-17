@@ -115,7 +115,7 @@
 - `person_id` references `users`
 - this is a joins table
 
-## `item_statuses`
+## `statuses`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
@@ -125,7 +125,7 @@
 | updated_at    | timestamp   | not null                       |
 - `item_id` references `items`
 
-## `item_dates`
+## `dates`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
@@ -135,7 +135,7 @@
 | updated_at    | timestamp   | not null                       |
 - `item_id` references `items`
 
-## `item_timelines`
+## `timelines`
 
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
