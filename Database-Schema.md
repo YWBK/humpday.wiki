@@ -71,7 +71,7 @@
 | updated_at    | timestamp   | not null                       |
 `board_id` references `boards`
 
-## `colummns`
+## `columns`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
