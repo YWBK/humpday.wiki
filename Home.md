@@ -6,6 +6,6 @@ Welcome to the humpday wiki!
 
 + [MVP List](mvp-list)
 + [Schema](database-schema)
++ [Backend Routes](backend-routes)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
-+ [Backend Routes](backend-routes)
