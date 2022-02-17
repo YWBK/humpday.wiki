@@ -8,7 +8,8 @@
 - If an invalid input is provided at any point in the sign up or log in process, appropriate error messages will be displayed. These will be cleared on navigating away from the form's page.
 - Users cannot use certain features without logging in (creating or deleting chirps, replies, likes, and follows, editing their own chirps and replies, feed of followed users)
 - Users can make searches and view an "explore" page, individual user profiles, and specific chirps without logging in.
-## 3. Workspaces & Boards (2 days)
+## 3. Accounts, Workspaces & Boards (2 days)
+- Accounts are organizations
 - The workspace navbar can be expanded and collapsed using a expand/collapse button
 - When expanded, the navbar has a dropdown menu of User's workspaces; the current workspace is selected
 - The dropdown includes:
