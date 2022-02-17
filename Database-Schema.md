@@ -102,6 +102,7 @@
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
 - `group_id` references `groups`
+- `items` have many-to-many relationships with `users`
 
 ## `item_persons`
 | `column name` | `data type` | `details`                      |
