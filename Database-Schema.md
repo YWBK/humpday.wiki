@@ -10,7 +10,27 @@
 | session_token   | string      | not null, unique, indexed      |
 | created_at      | timestamp   | not null                       |
 | updated_at      | timestamp   | not null                       |
-- `users` have many-to-many relationships with `workspaces`, `boards`, `items`, `updates`
+- `users` have many-to-many relationships with `accounts`, `workspaces`, `boards`, `items`
+
+## `accounts`
+| `column name` | `data type` | `details`                     |
+|---------------|-------------|-------------------------------|
+| id            | integer     | not null, unique, primary key |
+| account       | string      | not null, indexed             |
+| created_at    | timestamp   | not null                      |
+| updated_at    | timestamp   | not null                      |
+
+## `account_members`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, unique, primary key  |
+| account_id    | integer     | not null, indexed, foreign key |
+| user_id       | integer     | not null, indexed, foreign key |
+| created_at    | timestamp   | not null                       |
+| updated_at    | timestamp   | not null                       |
+- `account_id` references `accounts`
+- `user_id` references `users`
+- this is a joins table
 
 ## `workspaces`
 | `column name`  | `data type` | `details`                     |
@@ -18,9 +38,11 @@
 | id             | integer     | not null, unique, primary key |
 | workspace_name | string      | not null, indexed             |
 | owner_id       | integer     | not null, indexed, foreign key|
+| account_id     | integer     | not null, indexed, foreign key|
 | created_at     | timestamp   | not null                      |
 | updated_at     | timestamp   | not null                      |
 - `owner_id` references `users`
+- `account_id` references `accounts`
 - `workspaces` have many-to-many relationships with `users`
 
 ## `workspace_members`
