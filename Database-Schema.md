@@ -48,7 +48,6 @@
 - `workspace_id` references `workspaces`
 - `board_owner_id` references 
 - `boards` have a many-to-many relationship with `users`
-- All boards have a main table that cannot be deleted
 
 ## `board_members`
 | `column name` | `data type` | `details`                      |
