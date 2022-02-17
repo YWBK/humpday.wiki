@@ -101,7 +101,7 @@
 | group_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `group_id` references groups`
+- `group_id` references `groups`
 
 ## `item_persons`
 | `column name` | `data type` | `details`                      |
