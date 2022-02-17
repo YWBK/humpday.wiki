@@ -69,7 +69,7 @@
 | board_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-`board_id` references `boards`
+- `board_id` references `boards`
 
 ## `columns`
 | `column name` | `data type` | `details`                      |
