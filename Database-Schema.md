@@ -69,7 +69,7 @@
 | board_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-`board_id` references board
+`board_id` references `boards`
 
 ## `colummns`
 | `column name` | `data type` | `details`                      |
@@ -80,7 +80,7 @@
 | table_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `table_id` references `table
+- `table_id` references `tables`
 
 ## `groups`
 | `column name` | `data type` | `details`                      |
@@ -91,12 +91,60 @@
 | table_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `table_id` references `table
+- `table_id` references `tables`
 
 ## `items`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, unique, primary key  |
+| item_name     | string      |                                |
+| group_id      | integer     | not null, indexed, foreign key |
+| created_at    | timestamp   | not null                       |
+| updated_at    | timestamp   | not null                       |
+- `group_id` references groups`
 
 ## `item_persons`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, unique, primary key  |
+| item_id       | integer     | not null, indexed, foreign key |
+| person_id     | integer     | not null, indexed, foreign key |
+| created_at    | timestamp   | not null                       |
+| updated_at    | timestamp   | not null                       |
+- `item_id` references `items`
+- `person_id` references `users`
+- this is a joins table
 
-## `updates`
+## `item_statuses`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, unique, primary key  |
+| item_id       | integer     | not null, indexed, foreign key |
+| status        | string      |                                |
+| created_at    | timestamp   | not null                       |
+| updated_at    | timestamp   | not null                       |
+- `item_id` references `items`
+
+## `item_dates`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, unique, primary key  |
+| item_id       | integer     | not null, indexed, foreign key |
+| date          | date        |                                |
+| created_at    | timestamp   | not null                       |
+| updated_at    | timestamp   | not null                       |
+- `item_id` references `items`
+
+## `item_timelines`
+
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, unique, primary key  |
+| item_id       | integer     | not null, indexed, foreign key |
+| start_date    | date        |                                |
+| end_date      | date        |                                |
+| created_at    | timestamp   | not null                       |
+| updated_at    | timestamp   | not null                       |
+- `item_id` references `items`
 
 
