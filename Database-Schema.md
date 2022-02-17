@@ -48,6 +48,7 @@
 - `workspace_id` references `workspaces`
 - `board_owner_id` references 
 - `boards` have a many-to-many relationship with `users`
+- All boards have a main table that cannot be deleted
 
 ## `board_members`
 | `column name` | `data type` | `details`                      |
@@ -61,26 +62,16 @@
 - `user_id` references `users`
 - this is a joins table
 
-## `tables`
-| `column name` | `data type` | `details`                      |
-|---------------|-------------|--------------------------------|
-| id            | integer     | not null, unique, primary key  |
-| table_name    | string      | not null                       |
-| board_id      | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
-- `board_id` references `boards`
-
 ## `columns`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | column_name   | string      | not null                       |
 | column_type   | string      | not null                       |
-| table_id      | integer     | not null, indexed, foreign key |
+| board_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `table_id` references `tables`
+- `board_id` references `boards`
 
 ## `groups`
 | `column name` | `data type` | `details`                      |
@@ -88,10 +79,10 @@
 | id            | integer     | not null, unique, primary key  |
 | group_name    | string      | not null                       |
 | group_color   | string      | not null                       |
-| table_id      | integer     | not null, indexed, foreign key |
+| board_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `table_id` references `tables`
+- `board_id` references `boards`
 
 ## `items`
 | `column name` | `data type` | `details`                      |
