@@ -81,11 +81,11 @@
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | column_name   | string      | not null                       |
-| column_type   | string      | not null                       |
 | board_id      | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
 - `board_id` references `boards`
+- `columns` have a many-to-many relationship with `items`
 
 ## `groups`
 | `column name` | `data type` | `details`                      |
@@ -109,15 +109,28 @@
 - `group_id` references `groups`
 - `items` have many-to-many relationships with `users`
 
+## `cells`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, unique, primary key  |
+| column_id     | integer     | not null, indexed, foreign key |
+| item_id       | integer     | not null, indexed, foreign key |
+| created_at    | timestamp   | not null                       |
+| updated_at    | timestamp   | not null                       |
+- `column_id` references `columns`
+- `item_id` references `items`
+- this is a joins table
+
+
 ## `item_persons`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
+| cell_id       | integer     | not null, indexed, foreign key |
 | person_id     | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `item_id` references `items`
+- `cell_id` references `cells`
 - `person_id` references `users`
 - this is a joins table
 
@@ -125,24 +138,24 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
+| cell_id       | integer     | not null, indexed, foreign key |
 | board_id      | integer     | not null, indexed, foreign key |
 | status        | string      |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `item_id` references `items`
+- `cell_id` references `cells`
 - `board_id` references `boards`
 
 ## `dates`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
+| cell_id       | integer     | not null, indexed, foreign key |
 | board_id      | integer     | not null, indexed, foreign key |
 | date          | date        |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `item_id` references `items`
+- `cell_id` references `cells`
 - `board_id` references `boards`
 
 ## `timelines`
@@ -150,13 +163,13 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
+| cell_id       | integer     | not null, indexed, foreign key |
 | board_id      | integer     | not null, indexed, foreign key |
 | start_date    | date        |                                |
 | end_date      | date        |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `item_id` references `items`
+- `cell_id` references `cells`
 - `board_id` references `boards`
 
 
