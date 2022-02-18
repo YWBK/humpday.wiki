@@ -5,7 +5,7 @@
 |-----------------|-------------|--------------------------------|
 | id              | integer     | not null, unique, primary key  |
 | email           | string      | not null, indexed              |
-| account_id      | string      | not null, indexed, foreign key |
+| account_id      | integer     | not null, indexed, foreign key |
 | full_name       | string      | indexed                        |
 | password_digest | string      | not null                       |
 | session_token   | string      | not null, unique, indexed      |
@@ -20,7 +20,7 @@
 |------------------|-------------|-------------------------------|
 | id               | integer     | not null, unique, primary key |
 | account_name     | string      | not null, indexed             |
-| account_owner_id | string      | not null, indexed, foreign key|
+| account_owner_id | integer     | not null, indexed, foreign key|
 | created_at       | timestamp   | not null                      |
 | updated_at       | timestamp   | not null                      |
 - `account_owner_id` references `users`
