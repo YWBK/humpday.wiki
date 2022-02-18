@@ -16,7 +16,7 @@
 | `column name` | `data type` | `details`                     |
 |---------------|-------------|-------------------------------|
 | id            | integer     | not null, unique, primary key |
-| account       | string      | not null, indexed             |
+| account_name  | string      | not null, indexed             |
 | created_at    | timestamp   | not null                      |
 | updated_at    | timestamp   | not null                      |
 
@@ -33,14 +33,14 @@
 - this is a joins table
 
 ## `workspaces`
-| `column name`  | `data type` | `details`                     |
-|----------------|-------------|-------------------------------|
-| id             | integer     | not null, unique, primary key |
-| workspace_name | string      | not null, indexed             |
-| owner_id       | integer     | not null, indexed, foreign key|
-| account_id     | integer     | not null, indexed, foreign key|
-| created_at     | timestamp   | not null                      |
-| updated_at     | timestamp   | not null                      |
+| `column name`      | `data type` | `details`                     |
+|--------------------|-------------|-------------------------------|
+| id                 | integer     | not null, unique, primary key |
+| workspace_name     | string      | not null, indexed             |
+| workspace_owner_id | integer     | not null, indexed, foreign key|
+| account_id         | integer     | not null, indexed, foreign key|
+| created_at         | timestamp   | not null                      |
+| updated_at         | timestamp   | not null                      |
 - `owner_id` references `users`
 - `account_id` references `accounts`
 - `workspaces` have many-to-many relationships with `users`
