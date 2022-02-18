@@ -9,9 +9,9 @@
 - `DELETE /api/session` - log out
 
 ### `users`
+- `POST /api/users` - sign up
 - `GET /api/users` - shows all account members
 - `GET /api/users/:id` - show user profile
-- `POST /api/users` - sign up
 - `PATCH /api/users/:id` - edit user information
 
 ### `accounts`
