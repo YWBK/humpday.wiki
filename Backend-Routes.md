@@ -27,12 +27,18 @@
 - `PATCH /api/accounts/:account_id/workspaces/:id` - workspace owner may edit workspace
 - `DELETE /api/accounts/:account_id/workspaces/:id` - workspace owner may delete workspace
 
+### `workspace_members`
+- `GET /api/accounts/:account_id/workspace_members` - shows all workspace members
+
 ### `boards`
 - `POST /api/accounts/:account_id/boards` - workspace member may create new board
 - `GET /api/accounts/:account_id/boards` - workspace member may view all boards they are a board member of
 - `GET /api/accounts/:account_id/board/:id` - workspace member may view board they are a board member of
 - `PATCH /api/accounts/:account_id/boards/:id` - board owner may edit board; board member may edit board in accordance with permissions
 - `DELETE /api/accounts/:account_id/boards/:id` - board owner may delete board
+
+### `board_members`
+- `GET /api/accounts/:account_id/board_members` - shows all workspace members
 
 ### `columns`
 - `POST /api/accounts/:account_id/columns` - board owner or member may create column in accordance with permissions
