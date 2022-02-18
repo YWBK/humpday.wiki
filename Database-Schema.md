@@ -3,8 +3,8 @@
 ## `users`
 | `column name`   | `data type` | `details`                      |
 |-----------------|-------------|--------------------------------|
-| id              | integer     | not null, unique, primary key |
-| email           | string      | not null, indexed, unique       |
+| id              | integer     | not null, unique, primary key  |
+| email           | string      | not null, indexed, unique      |
 | full_name       | string      | indexed                        |
 | password_digest | string      | not null                       |
 | session_token   | string      | not null, unique, indexed      |
