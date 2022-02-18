@@ -37,7 +37,7 @@
 - `PATCH /api/accounts/:id/columns/:id` - board owner or member may edit column in accordance with permissions
 - `DELETE /api/accounts/:id/columns/:id` - board owner or member may delete column in accordance with permissions
 
-## `groups
+## `groups`
 - `POST /api/accounts/:id/groups` - board owner or member may create group in accordance with permissions
 - `PATCH /api/accounts/:id/groups/:id` - board owner or member may edit group in accordance with permissions
 - `DELETE /api/accounts/:id/groups/:id` - board owner or member may delete group in accordance with permissions
