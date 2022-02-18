@@ -17,9 +17,10 @@
 |------------------|-------------|-------------------------------|
 | id               | integer     | not null, unique, primary key |
 | account_name     | string      | not null, indexed             |
-| account_owner_id | string      | not null, indexed             |
+| account_owner_id | string      | not null, indexed, foreign key|
 | created_at       | timestamp   | not null                      |
 | updated_at       | timestamp   | not null                      |
+- `account_owner_id` references `users`
 
 ## `account_members`
 | `column name` | `data type` | `details`                      |
@@ -42,7 +43,7 @@
 | account_id         | integer     | not null, indexed, foreign key|
 | created_at         | timestamp   | not null                      |
 | updated_at         | timestamp   | not null                      |
-- `owner_id` references `users`
+- `workspace_owner_id` references `users`
 - `account_id` references `accounts`
 - `workspaces` have many-to-many relationships with `users`
 
