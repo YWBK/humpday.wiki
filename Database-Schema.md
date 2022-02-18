@@ -139,24 +139,20 @@
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | cell_id       | integer     | not null, indexed, foreign key |
-| board_id      | integer     | not null, indexed, foreign key |
 | status        | string      |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
 - `cell_id` references `cells`
-- `board_id` references `boards`
 
 ## `dates`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | cell_id       | integer     | not null, indexed, foreign key |
-| board_id      | integer     | not null, indexed, foreign key |
 | date          | date        |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
 - `cell_id` references `cells`
-- `board_id` references `boards`
 
 ## `timelines`
 
@@ -164,12 +160,8 @@
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | cell_id       | integer     | not null, indexed, foreign key |
-| board_id      | integer     | not null, indexed, foreign key |
 | start_date    | date        |                                |
 | end_date      | date        |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
 - `cell_id` references `cells`
-- `board_id` references `boards`
-
-
