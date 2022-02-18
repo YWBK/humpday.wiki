@@ -32,6 +32,7 @@
 | updated_at    | timestamp   | not null                       |
 - `account_id` references `accounts`
 - `user_id` references `users`
+- index on `[:account_id, :user_id], unique: true`
 - this is a joins table
 
 ## `workspaces`
