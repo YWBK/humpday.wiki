@@ -13,12 +13,13 @@
 - `users` have many-to-many relationships with `accounts`, `workspaces`, `boards`, `items`
 
 ## `accounts`
-| `column name` | `data type` | `details`                     |
-|---------------|-------------|-------------------------------|
-| id            | integer     | not null, unique, primary key |
-| account_name  | string      | not null, indexed             |
-| created_at    | timestamp   | not null                      |
-| updated_at    | timestamp   | not null                      |
+| `column name`    | `data type` | `details`                     |
+|------------------|-------------|-------------------------------|
+| id               | integer     | not null, unique, primary key |
+| account_name     | string      | not null, indexed             |
+| account_owner_id | string      | not null, indexed             |
+| created_at       | timestamp   | not null                      |
+| updated_at       | timestamp   | not null                      |
 
 ## `account_members`
 | `column name` | `data type` | `details`                      |
