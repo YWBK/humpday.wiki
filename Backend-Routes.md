@@ -45,6 +45,7 @@
 - `DELETE /api/accounts/:id/groups/:id` - board owner or member may delete group in accordance with permissions
 
 ### `items`
-- `POST /api/accounts/:id/items` - board owner or member may create item in accordance with permissions
-- `PATCH /api/accounts/:id/items/:id` - board owner or member may edit item in accordance with permissions
-- `DELETE /api/accounts/:id/items/:id` - board owner or member may delete item in accordance with permissions
+- `POST /api/accounts/:id/boards/:id/items` - board owner or member may create item in accordance with permissions
+- `GET /api/accounts/:id/boards/:id/items/:id` - board member may view item page
+- `PATCH /api/accounts/:id/boards/:id/items/:id` - board owner or member may edit item in accordance with permissions
+- `DELETE /api/accounts/:id/boards/:id/items/:id` - board owner or member may delete item in accordance with permissions
