@@ -4,13 +4,16 @@
 | `column name`   | `data type` | `details`                      |
 |-----------------|-------------|--------------------------------|
 | id              | integer     | not null, unique, primary key  |
-| email           | string      | not null, indexed, unique      |
+| email           | string      | not null, indexed              |
+| account_id      | string      | not null, indexed, foreign key |
 | full_name       | string      | indexed                        |
 | password_digest | string      | not null                       |
 | session_token   | string      | not null, unique, indexed      |
 | created_at      | timestamp   | not null                       |
 | updated_at      | timestamp   | not null                       |
-- `users` have many-to-many relationships with `accounts`, `workspaces`, `boards`, `items`
+- `account_id` references `accounts 
+- `users` have many-to-many relationships with `workspaces`, `boards`, `items`
+- index on `[:account_id, :email], unique: true`
 
 ## `accounts`
 | `column name`    | `data type` | `details`                     |
@@ -21,19 +24,6 @@
 | created_at       | timestamp   | not null                      |
 | updated_at       | timestamp   | not null                      |
 - `account_owner_id` references `users`
-
-## `account_members`
-| `column name` | `data type` | `details`                      |
-|---------------|-------------|--------------------------------|
-| id            | integer     | not null, unique, primary key  |
-| account_id    | integer     | not null, indexed, foreign key |
-| user_id       | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
-- `account_id` references `accounts`
-- `user_id` references `users`
-- index on `[:account_id, :user_id], unique: true`
-- this is a joins table
 
 ## `workspaces`
 | `column name`      | `data type` | `details`                     |
