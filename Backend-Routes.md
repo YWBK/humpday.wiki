@@ -8,5 +8,8 @@
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
 
- `users`
+## `users`
 - `GET /api/users/:id` - 
+
+## `accounts`
+- `POST 
