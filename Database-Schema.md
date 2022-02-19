@@ -9,8 +9,8 @@
 | full_name       | string      | indexed                        |
 | password_digest | string      | not null                       |
 | session_token   | string      | not null, unique, indexed      |
-| created_at      | timestamp   | not null                       |
-| updated_at      | timestamp   | not null                       |
+| created_at      | datetime    | not null                       |
+| updated_at      | datetime    | not null                       |
 - `account_id` references `accounts 
 - `users` have many-to-many relationships with `workspaces`, `boards`, `items`
 - index on `[:account_id, :email], unique: true`
@@ -21,8 +21,8 @@
 | id               | integer     | not null, unique, primary key |
 | account_name     | string      | not null, indexed             |
 | account_owner_id | integer     | not null, indexed, foreign key|
-| created_at       | timestamp   | not null                      |
-| updated_at       | timestamp   | not null                      |
+| created_at       | datetime    | not null                      |
+| updated_at       | datetime    | not null                      |
 - `account_owner_id` references `users`
 
 ## `workspaces`
@@ -32,8 +32,8 @@
 | workspace_name     | string      | not null, indexed             |
 | workspace_owner_id | integer     | not null, indexed, foreign key|
 | account_id         | integer     | not null, indexed, foreign key|
-| created_at         | timestamp   | not null                      |
-| updated_at         | timestamp   | not null                      |
+| created_at         | datetime    | not null                      |
+| updated_at         | datetime    | not null                      |
 - `workspace_owner_id` references `users`
 - `account_id` references `accounts`
 - `workspaces` have many-to-many relationships with `users`
@@ -44,8 +44,8 @@
 | id            | integer     | not null, unique, primary key  |
 | workspace_id  | integer     | not null, indexed, foreign key |
 | user_id       | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `workspace_id` references `workspaces`
 - `user_id` references `users`
 - this is a joins table
@@ -58,8 +58,8 @@
 | workspace_id      | integer     | not null, indexed, foreign key |
 | board_owner_id    | integer     | not null, indexed, foreign key |
 | board_permissions | integer     | not null                       |
-| created_at        | timestamp   | not null                       |
-| updated_at        | timestamp   | not null                       |
+| created_at        | datetime    | not null                       |
+| updated_at        | datetime    | not null                       |
 - `workspace_id` references `workspaces`
 - `board_owner_id` references 
 - `boards` have a many-to-many relationship with `users`
@@ -70,8 +70,8 @@
 | id            | integer     | not null, unique, primary key  |
 | board_id      | integer     | not null, indexed, foreign key |
 | user_id       | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `board_id` references `board`
 - `user_id` references `users`
 - this is a joins table
@@ -82,8 +82,8 @@
 | id            | integer     | not null, unique, primary key  |
 | column_name   | string      | not null                       |
 | board_id      | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `board_id` references `boards`
 - `columns` have a many-to-many relationship with `items`
 
@@ -94,8 +94,8 @@
 | group_name    | string      | not null                       |
 | group_color   | string      | not null                       |
 | board_id      | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `board_id` references `boards`
 
 ## `items`
@@ -104,8 +104,8 @@
 | id            | integer     | not null, unique, primary key  |
 | item_name     | string      |                                |
 | group_id      | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `group_id` references `groups`
 - `items` have many-to-many relationships with `users`
 
@@ -115,8 +115,8 @@
 | id            | integer     | not null, unique, primary key  |
 | column_id     | integer     | not null, indexed, foreign key |
 | item_id       | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `column_id` references `columns`
 - `item_id` references `items`
 - this is a joins table
@@ -128,8 +128,8 @@
 | id            | integer     | not null, unique, primary key  |
 | item_id       | integer     | not null, indexed, foreign key |
 | person_id     | integer     | not null, indexed, foreign key |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `item_id` references `items`
 - `person_id` references `users`
 - this is a joins table
@@ -140,8 +140,8 @@
 | id            | integer     | not null, unique, primary key  |
 | item_id       | integer     | not null, indexed, foreign key |
 | status        | string      |                                |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `item_id` references `items`
 
 ## `dates`
@@ -149,8 +149,8 @@
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | item_id       | integer     | not null, indexed, foreign key |
-| date          | date        |                                |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
+| date          | datetime    |                                |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 - `item_id` references `items`
 
