@@ -43,7 +43,7 @@
 ## 4. Tables & Groups (3 days)
 - At the top of the table there is an Add button where User can add item, column, or group
 - The default table headers are:
-    - Group Title, containing the following required fields:
+    - Unnamed main (groupName will go here), containing the following required fields:
         - Selection box
             - User may select multiple items by selecting multiple boxes
             - Alternatively, User may use Ctrl + Click anywhere on a item to select it
