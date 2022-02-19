@@ -32,13 +32,13 @@
 - User can add views to the board
 - Board owners have full permissions to boards
 - Board owners can define permissions for other users of their boards
-    - Write updates only
+    - 1. Write updates only
         - Write updates
-    - Edit content only in items assigned to them in the Person column(s)
+    - 2. Edit content only in items assigned to them in the Person column(s)
         - Edit content in assigned items only & the aforementioned permission
-    - Edit content
+    - 3. Edit content
         - Add/Move/Delete items & the aforementioned permissions
-    - Edit everything
+    - 4. Edit everything
         - Add/Move/Delete Groups & Columns & the aforementioned permissions
 ## 4. Tables & Groups (3 days)
 - At the top of the table there is an Add button where User can add item, column, or group
