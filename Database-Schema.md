@@ -149,7 +149,8 @@
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | item_id       | integer     | not null, indexed, foreign key |
-| date          | datetime    |                                |
+| date          | date        |                                |
+| time          | time        |                                |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
 - `item_id` references `items`
