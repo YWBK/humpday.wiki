@@ -154,14 +154,3 @@
 | updated_at    | timestamp   | not null                       |
 - `item_id` references `items`
 
-## `timelines`
-
-| `column name` | `data type` | `details`                      |
-|---------------|-------------|--------------------------------|
-| id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
-| start_date    | date        |                                |
-| end_date      | date        |                                |
-| created_at    | timestamp   | not null                       |
-| updated_at    | timestamp   | not null                       |
-- `item_id` references `items`
