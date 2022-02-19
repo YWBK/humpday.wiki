@@ -57,7 +57,7 @@
 | board_name        | integer     | not null, indexed, foreign key |
 | workspace_id      | integer     | not null, indexed, foreign key |
 | board_owner_id    | integer     | not null, indexed, foreign key |
-| board_permissions | string      | not null                       |
+| board_permissions | integer     | not null                       |
 | created_at        | timestamp   | not null                       |
 | updated_at        | timestamp   | not null                       |
 - `workspace_id` references `workspaces`
