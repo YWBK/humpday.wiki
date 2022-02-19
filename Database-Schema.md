@@ -126,11 +126,11 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| cell_id       | integer     | not null, indexed, foreign key |
+| item_id       | integer     | not null, indexed, foreign key |
 | person_id     | integer     | not null, indexed, foreign key |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `cell_id` references `cells`
+- `item_id` references `items`
 - `person_id` references `users`
 - this is a joins table
 
@@ -138,30 +138,30 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| cell_id       | integer     | not null, indexed, foreign key |
+| item_id       | integer     | not null, indexed, foreign key |
 | status        | string      |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `cell_id` references `cells`
+- `item_id` references `items`
 
 ## `dates`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| cell_id       | integer     | not null, indexed, foreign key |
+| item_id       | integer     | not null, indexed, foreign key |
 | date          | date        |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `cell_id` references `cells`
+- `item_id` references `items`
 
 ## `timelines`
 
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| cell_id       | integer     | not null, indexed, foreign key |
+| item_id       | integer     | not null, indexed, foreign key |
 | start_date    | date        |                                |
 | end_date      | date        |                                |
 | created_at    | timestamp   | not null                       |
 | updated_at    | timestamp   | not null                       |
-- `cell_id` references `cells`
+- `item_id` references `items`
