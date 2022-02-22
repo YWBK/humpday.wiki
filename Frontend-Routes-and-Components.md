@@ -13,7 +13,7 @@
     - `SignupPage`
 
 ## Main Component - Not Logged In
-- `/account
+- `/account`
     - redirects to `/account/auth/login_humpday/email_password`
 - `/account/auth/login_humpday/email_password`
     - `LoginPage`
