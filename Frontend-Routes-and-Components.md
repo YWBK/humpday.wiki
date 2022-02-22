@@ -32,15 +32,15 @@
         - Button to `/account/users/:userId`
         - Button to `/account/users/all`
         - Button to log out
-- `/account
+- `/account`
     - `HomePage`
 - `/account/workspaces/:workspaceId`
     - `WorkspacePage`
         - `RecentBoards`
         - `Members`
 - `/account/boards/:boardId`
-    - `Board Title
-    - `ViewsBar
+    - `Board Title`
+    - `ViewsBar`
     - `MainTable`
         - `TableButtonsBar`
         - `Group`
