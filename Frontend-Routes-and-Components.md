@@ -45,7 +45,7 @@
         - `TableButtonsBar`
         - `Group`
             - `GroupTitle`
-            - `Columns`
+            - `Column`
             - `Item`
             - `Cell`
         - `AddGroup`
