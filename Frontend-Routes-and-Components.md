@@ -13,11 +13,11 @@
     - `SignupPage`
 
 ## Main Component - Not Logged In
-- `/account`
+- `/:accountName`
     - redirects to `/account/auth/login_humpday/email_password`
-- `/account/auth/login_humpday/email_password`
+- `/:accountName/auth/login_humpday/email_password`
     - `LoginPage`
-- `/account/auth/login_humpday/forgot_password`
+- `/:accountName/auth/login_humpday/forgot_password`
     - `ForgotPasswordPage`
 
 ## Main Component - Logged In
@@ -32,13 +32,13 @@
         - Button to `/account/users/:userId`
         - Button to `/account/users/all`
         - Button to log out
-- `/account`
+- `/:accountName`
     - `HomePage`
-- `/account/workspaces/:workspaceId`
+- `/:accountName/workspaces/:workspaceId`
     - `WorkspacePage`
         - `RecentBoards`
         - `Members`
-- `/account/boards/:boardId`
+- `/:accountName/boards/:boardId`
     - `Board Title`
     - `ViewsBar`
     - `MainTable`
@@ -49,10 +49,10 @@
             - `Item`
             - `Cell`
         - `AddGroup`
-- `/account/users/:userId`
+- `/:accountName/users/:userId`
     - `ProfilePage`
         - `PersonalInfo`
-- `/account/users/all`
+- `/:accountName/users/all`
     - `UsersPage`
 
 ## Modals
