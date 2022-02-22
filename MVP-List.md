@@ -43,11 +43,12 @@
 ## 4. Tables & Groups (3 days)
 - At the top of the table there is an Add button where User can add item, column, or group
 - The default table headers are:
-    - Unnamed main (groupName will go here), containing the following required fields:
-        - Selection box
+    - Selection box - applied to table header and all items below
+            - User may select all group items by selecting group's header box
             - User may select multiple items by selecting multiple boxes
             - Alternatively, User may use Ctrl + Click anywhere on a item to select it
             - Selected items can be duplicated (with or without their updates), deleted, or moved to another group or board
+    - Item name, containing the following required fields:
         - Item name
             - Clicking on the name allows User to rename the item
         - Conversation
