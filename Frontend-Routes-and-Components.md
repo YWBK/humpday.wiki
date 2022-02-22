@@ -14,7 +14,7 @@
 
 ## Main Component - Not Logged In
 - `/:accountName`
-    - redirects to `/account/auth/login_humpday/email_password`
+    - redirects to `/:accountName/auth/login_humpday/email_password`
 - `/:accountName/auth/login_humpday/email_password`
     - `LoginPage`
 - `/:accountName/auth/login_humpday/forgot_password`
@@ -29,8 +29,8 @@
             - `WorkspacesBar`
             - `BoardsIndex`
     - Button for user modal
-        - Button to `/account/users/:userId`
-        - Button to `/account/users/all`
+        - Button to `/:accountName/users/:userId`
+        - Button to `/:accountName/users/all`
         - Button to log out
 - `/:accountName`
     - `HomePage`
