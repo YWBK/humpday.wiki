@@ -54,7 +54,7 @@
 | `column name`     | `data type` | `details`                      |
 |-------------------|-------------|--------------------------------|
 | id                | integer     | not null, unique, primary key  |
-| board_name        | integer     | not null, indexed, foreign key |
+| board_name        | string      | not null, indexed, foreign key |
 | workspace_id      | integer     | not null, indexed, foreign key |
 | board_owner_id    | integer     | not null, indexed, foreign key |
 | board_permissions | integer     | not null                       |
