@@ -158,36 +158,36 @@
         item_persons: {
             1: {
                 id: 1,
-                itemId: 1,
+                cellId: 1,
                 personId: 1
             },
             2: {
                 id: 2,
-                itemId: 2,
+                cellId: 2,
                 personId: 2
             }
         },
         statuses: {
             1: {
                 id: 1,
-                itemId: 1,
+                cellId: 1,
                 status: 'Working On It'
             },
             2: {
                 id: 2,
-                itemId: 2,
+                cellId: 2,
                 status: ''
             }
         },
         dates: {
             1: {
                 id: 1,
-                itemId: 1,
+                cellId: 1,
                 date: 03-11-2022
             },
             2: {
                 id: 2,
-                itemId: 2,
+                cellId: 2,
                 date: ''
             }
         },
