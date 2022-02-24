@@ -4,7 +4,6 @@
 {
     entities: {
         users: {
-            byId: {
                 1: {
                     id: 1,
                     email: "bkim@xyz.com",
@@ -17,8 +16,6 @@
                     accountId: 1,
                     fullName: 'john doe'
                 }
-            },
-            allIds: [1, 2]
         },
         accounts: {
             byId: {
