@@ -134,11 +134,11 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
+| cell_id       | integer     | not null, indexed, foreign key |
 | person_id     | integer     | not null, indexed, foreign key |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
-- `item_id` references `items`
+- `cell_id` references `cells`
 - `person_id` references `users`
 - this is a joins table
 
@@ -146,19 +146,19 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
+| cell_id       | integer     | not null, indexed, foreign key |
 | status        | string      |                                |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
-- `item_id` references `items`
+- `cell_id` references `cells`
 
 ## `dates`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
-| item_id       | integer     | not null, indexed, foreign key |
+| cell_id       | integer     | not null, indexed, foreign key |
 | date          | date        |                                |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
-- `item_id` references `items`
+- `cell_id` references `cells`
 
