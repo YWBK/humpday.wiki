@@ -21,34 +21,30 @@
 - `DELETE /api/accounts/:id` - account owner may delete account
 
 ### `workspaces`
-- `POST /api/accounts/:account_id/workspaces` - account member may create new workspace
-- `GET /api/accounts/:account_id/workspaces` - account member may view all workspaces they are a workspace member of
-- `GET /api/accounts/:account_id/workspaces/:id` - account member may view workspace they are a workspace member of
-- `PATCH /api/accounts/:account_id/workspaces/:id` - workspace owner may edit workspace
-- `DELETE /api/accounts/:account_id/workspaces/:id` - workspace owner may delete workspace
-
-### `workspace_members`
-- `GET /api/accounts/:account_id/workspace_members` - shows all workspace members
+- `POST /api/workspaces` - account member may create new workspace
+- `GET /api/workspaces` - account member may view index of all workspaces they are a workspace member of
+- `GET /api/workspaces/:id` - account member may view workspace they are a workspace member of
+- `PATCH /api/workspaces/:id` - workspace owner may edit workspace
+- `DELETE /api/workspaces/:id` - workspace owner may delete workspace
 
 ### `boards`
-- `POST /api/accounts/:account_id/boards` - workspace member may create new board
-- `GET /api/accounts/:account_id/boards` - workspace member may view all boards they are a board member of
-- `GET /api/accounts/:account_id/board/:id` - workspace member may view board they are a board member of
-- `PATCH /api/accounts/:account_id/boards/:id` - board owner may edit board; board member may edit board in accordance with permissions
-- `DELETE /api/accounts/:account_id/boards/:id` - board owner may delete board
+- `POST /api/boards` - workspace member may create new board
+- `GET /api/boards` - workspace member may view index of all boards they are a board member of
+- `GET /api/boards/:id` - workspace member may view board they are a board member of
+- `PATCH /api/boards/:id` - board owner may edit board; board member may edit board in accordance with board permissions
+- `DELETE /api/boards/:id` - board owner may delete board
 
 ### `columns`
-- `POST /api/columns` - board owner or member may create column in accordance with permissions
-- `PATCH /api/columns/:id` - board owner or member may edit column in accordance with permissions
-- `DELETE /api/columns/:id` - board owner or member may delete column in accordance with permissions
+- `POST /api/columns` - board owner may create column; board member may create column in accordance with board permissions
+- `PATCH /api/columns/:id` - board owner may edit column; board member may edit column in accordance with board permissions
+- `DELETE /api/columns/:id` - board owner may delete column; board member may delete column in accordance with board permissions
 
 ### `groups`
-- `POST /api/groups` - board owner or member may create group in accordance with permissions
-- `PATCH /api/groups/:id` - board owner or member may edit group in accordance with permissions
-- `DELETE /api/groups/:id` - board owner or member may delete group in accordance with permissions
+- `POST /api/groups` - board owner may create group; board member may create group in accordance with board permissions
+- `PATCH /api/groups/:id` - board owner may edit group; board member may edit group in accordance with board permissions
+- `DELETE /api/groups/:id` - board owner may delete group; board member may delete group in accordance with board permissions
 
 ### `items`
-- `POST /api/items` - board owner or member may create item in accordance with permissions
-- `GET /api/items/:id` - board member may view item page
-- `PATCH /api/items/:id` - board owner or member may edit item in accordance with permissions
-- `DELETE /api/items/:id` - board owner or member may delete item in accordance with permissions
+- `POST /api/items` - board owner may create item; board member may create item in accordance with board permissions
+- `PATCH /api/items/:id` - board owner may edit item; board member may edit item in accordance with board permissions
+- `DELETE /api/items/:id` - board owner may delete item; board member may delete item in accordance with board permissions
