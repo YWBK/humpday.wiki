@@ -61,13 +61,13 @@
 | board_owner_id    | integer     | not null, indexed, foreign key |
 | board_permissions | integer     | not null                       |
 | column_ids        | array       | not null, indexed              |
-| item_ids          | array       | not null, indexed              |
+| group_ids         | array       | not null, indexed              |
 | created_at        | datetime    | not null                       |
 | updated_at        | datetime    | not null                       |
 - `workspace_id` references `workspaces`
 - `board_owner_id` references 
 - `boards` have a many-to-many relationship with `users`
-- `column_ids` and `item_ids` are arrays of ids referencing `columns` and `items`, respectively
+- `column_ids` and `group_ids` are arrays of ids referencing `columns` and `groups`, respectively
 
 ## `board_members`
 | `column name` | `data type` | `details`                      |
@@ -100,9 +100,11 @@
 | group_name    | string      | not null                       |
 | group_color   | string      | not null                       |
 | board_id      | integer     | not null, indexed, foreign key |
+| item_is       | array       | not null, indexed              |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
 - `board_id` references `boards`
+- `item_ids` is an array of ids referencing `items`
 
 ## `items`
 | `column name` | `data type` | `details`                      |
