@@ -23,15 +23,11 @@
 
 ### `workspaces`
 - `POST /api/workspaces` - account member may create new workspace
-- `GET /api/workspaces` - account member may view index of all workspaces they are a workspace member of
-- `GET /api/workspaces/:id` - account member may view workspace they are a workspace member of
 - `PATCH /api/workspaces/:id` - workspace owner may edit workspace
 - `DELETE /api/workspaces/:id` - workspace owner may delete workspace
 
 ### `boards`
 - `POST /api/boards` - workspace member may create new board
-- `GET /api/boards` - workspace member may view index of all boards they are a board member of
-- `GET /api/boards/:id` - workspace member may view board they are a board member of
 - `PATCH /api/boards/:id` - board owner or board member may edit board in accordance with board permissions
 - `DELETE /api/boards/:id` - board owner may delete board
 
