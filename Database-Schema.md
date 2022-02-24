@@ -100,7 +100,7 @@
 | group_name    | string      | not null                       |
 | group_color   | string      | not null                       |
 | board_id      | integer     | not null, indexed, foreign key |
-| item_is       | array       | not null, indexed              |
+| item_ids      | array       | not null, indexed              |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
 - `board_id` references `boards`
