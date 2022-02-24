@@ -32,6 +32,7 @@
 | workspace_name     | string      | not null, indexed             |
 | workspace_owner_id | integer     | not null, indexed, foreign key|
 | account_id         | integer     | not null, indexed, foreign key|
+| board_ids          | array       | not null, indexed             |
 | created_at         | datetime    | not null                      |
 | updated_at         | datetime    | not null                      |
 - `workspace_owner_id` references `users`
@@ -58,8 +59,8 @@
 | workspace_id      | integer     | not null, indexed, foreign key |
 | board_owner_id    | integer     | not null, indexed, foreign key |
 | board_permissions | integer     | not null                       |
-| column_ids        | array       | not null                       |
-| item_ids          | array       |                                |
+| column_ids        | array       | not null, indexed              |
+| item_ids          | array       | not null, indexed              |
 | created_at        | datetime    | not null                       |
 | updated_at        | datetime    | not null                       |
 - `workspace_id` references `workspaces`
