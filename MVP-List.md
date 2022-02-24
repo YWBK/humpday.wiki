@@ -1,4 +1,5 @@
 # MVP List
+- humpday.com is a clone of monday.com, a work management software. After initial account setup by the account owner, additional users can join an account. Users can create workspaces within an account and boards with workspaces. Boards are tables with groups and columns. Groups contain items and columns can be item name, person, status, or date. Through these tools, users can efficiently and effectively manage their work. 
 ## 1. Hosting on Heroku (0.5 days)
 ## 2. Splash/Authentication (2 days)
 - Landing page from navigating to the root route will differ between logged in and logged out users
