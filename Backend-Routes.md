@@ -37,21 +37,18 @@
 - `PATCH /api/accounts/:account_id/boards/:id` - board owner may edit board; board member may edit board in accordance with permissions
 - `DELETE /api/accounts/:account_id/boards/:id` - board owner may delete board
 
-### `board_members`
-- `GET /api/accounts/:account_id/board_members` - shows all workspace members
-
 ### `columns`
-- `POST /api/accounts/:account_id/columns` - board owner or member may create column in accordance with permissions
-- `PATCH /api/accounts/:account_id/columns/:id` - board owner or member may edit column in accordance with permissions
-- `DELETE /api/accounts/:account_id/columns/:id` - board owner or member may delete column in accordance with permissions
+- `POST /api/columns` - board owner or member may create column in accordance with permissions
+- `PATCH /api/columns/:id` - board owner or member may edit column in accordance with permissions
+- `DELETE /api/columns/:id` - board owner or member may delete column in accordance with permissions
 
 ### `groups`
-- `POST /api/accounts/:account_id/groups` - board owner or member may create group in accordance with permissions
-- `PATCH /api/accounts/:account_id/groups/:id` - board owner or member may edit group in accordance with permissions
-- `DELETE /api/accounts/:account_id/groups/:id` - board owner or member may delete group in accordance with permissions
+- `POST /api/groups` - board owner or member may create group in accordance with permissions
+- `PATCH /api/groups/:id` - board owner or member may edit group in accordance with permissions
+- `DELETE /api/groups/:id` - board owner or member may delete group in accordance with permissions
 
 ### `items`
-- `POST /api/accounts/:account_id/boards/:board_id/items` - board owner or member may create item in accordance with permissions
-- `GET /api/accounts/:account_id/boards/:board_id/items/:id` - board member may view item page
-- `PATCH /api/accounts/:account_id/boards/:board_id/items/:id` - board owner or member may edit item in accordance with permissions
-- `DELETE /api/accounts/:account_id/boards/:board_id/items/:id` - board owner or member may delete item in accordance with permissions
+- `POST /api/items` - board owner or member may create item in accordance with permissions
+- `GET /api/items/:id` - board member may view item page
+- `PATCH /api/items/:id` - board owner or member may edit item in accordance with permissions
+- `DELETE /api/items/:id` - board owner or member may delete item in accordance with permissions
