@@ -4,6 +4,7 @@
 - `GET /` `StaticPagesController#root`
 
 ## API Endpoints
+
 ### `session`
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
@@ -31,20 +32,20 @@
 - `POST /api/boards` - workspace member may create new board
 - `GET /api/boards` - workspace member may view index of all boards they are a board member of
 - `GET /api/boards/:id` - workspace member may view board they are a board member of
-- `PATCH /api/boards/:id` - board owner may edit board; board member may edit board in accordance with board permissions
+- `PATCH /api/boards/:id` - board owner or board member may edit board in accordance with board permissions
 - `DELETE /api/boards/:id` - board owner may delete board
 
 ### `columns`
-- `POST /api/columns` - board owner may create column; board member may create column in accordance with board permissions
-- `PATCH /api/columns/:id` - board owner may edit column; board member may edit column in accordance with board permissions
-- `DELETE /api/columns/:id` - board owner may delete column; board member may delete column in accordance with board permissions
+- `POST /api/columns` - board owner or board member may create column in accordance with board permissions
+- `PATCH /api/columns/:id` - board owner or board member may edit column in accordance with board permissions
+- `DELETE /api/columns/:id` - board owner or board member may delete column in accordance with board permissions
 
 ### `groups`
-- `POST /api/groups` - board owner may create group; board member may create group in accordance with board permissions
-- `PATCH /api/groups/:id` - board owner may edit group; board member may edit group in accordance with board permissions
-- `DELETE /api/groups/:id` - board owner may delete group; board member may delete group in accordance with board permissions
+- `POST /api/groups` - board owner or board member may create group in accordance with board permissions
+- `PATCH /api/groups/:id` - board owner or board member may edit group in accordance with board permissions
+- `DELETE /api/groups/:id` - board owner or board member may delete group in accordance with board permissions
 
 ### `items`
-- `POST /api/items` - board owner may create item; board member may create item in accordance with board permissions
-- `PATCH /api/items/:id` - board owner may edit item; board member may edit item in accordance with board permissions
-- `DELETE /api/items/:id` - board owner may delete item; board member may delete item in accordance with board permissions
+- `POST /api/items` - board owner or board member may create item in accordance with board permissions
+- `PATCH /api/items/:id` - board owner or board member may edit item in accordance with board permissions
+- `DELETE /api/items/:id` - board owner or board member may delete item in accordance with board permissions
