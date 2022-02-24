@@ -38,6 +38,7 @@
 - `workspace_owner_id` references `users`
 - `account_id` references `accounts`
 - `workspaces` have many-to-many relationships with `users`
+- `board_ids` is an array of ids referencing `boards`
 
 ## `workspace_members`
 | `column name` | `data type` | `details`                      |
@@ -66,7 +67,7 @@
 - `workspace_id` references `workspaces`
 - `board_owner_id` references 
 - `boards` have a many-to-many relationship with `users`
-- `column_ids` and `item_ids` are arrays referencing `columns` and `items`, respectively
+- `column_ids` and `item_ids` are arrays of ids referencing `columns` and `items`, respectively
 
 ## `board_members`
 | `column name` | `data type` | `details`                      |
