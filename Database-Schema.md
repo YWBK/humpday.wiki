@@ -11,7 +11,7 @@
 | session_token   | string      | not null, unique, indexed      |
 | created_at      | datetime    | not null                       |
 | updated_at      | datetime    | not null                       |
-- `account_id` references `accounts 
+- `account_id` references `accounts` 
 - `users` have many-to-many relationships with `workspaces`, `boards`, `items`
 - index on `[:account_id, :email], unique: true`
 
@@ -58,11 +58,14 @@
 | workspace_id      | integer     | not null, indexed, foreign key |
 | board_owner_id    | integer     | not null, indexed, foreign key |
 | board_permissions | integer     | not null                       |
+| column_ids        | array       | not null                       |
+| item_ids          | array       |                                |
 | created_at        | datetime    | not null                       |
 | updated_at        | datetime    | not null                       |
 - `workspace_id` references `workspaces`
 - `board_owner_id` references 
 - `boards` have a many-to-many relationship with `users`
+- `column_ids` and `item_ids` are arrays referencing `columns` and `items`, respectively
 
 ## `board_members`
 | `column name` | `data type` | `details`                      |
@@ -81,6 +84,7 @@
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, unique, primary key  |
 | column_name   | string      | not null                       |
+| column_type   | string      | not null                       |
 | board_id      | integer     | not null, indexed, foreign key |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
