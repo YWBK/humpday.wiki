@@ -16,13 +16,13 @@
 - index on `[:account_id, :email], unique: true`
 
 ## `accounts`
-| `column name`    | `data type` | `details`                     |
-|------------------|-------------|-------------------------------|
-| id               | integer     | not null, unique, primary key |
-| account_name     | string      | not null, indexed             |
-| account_owner_id | integer     | not null, indexed, foreign key|
-| created_at       | datetime    | not null                      |
-| updated_at       | datetime    | not null                      |
+| `column name`    | `data type` | `details`                            |
+|------------------|-------------|--------------------------------------|
+| id               | integer     | not null, unique, primary key        |
+| account_name     | string      | not null, unique, indexed            |
+| account_owner_id | integer     | not null, unique indexed, foreign key|
+| created_at       | datetime    | not null                             |
+| updated_at       | datetime    | not null                             |
 - `account_owner_id` references `users`
 
 ## `workspaces`
