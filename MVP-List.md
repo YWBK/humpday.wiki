@@ -7,8 +7,7 @@ humpday.com is a clone of monday.com, a work management software. After initial 
 - Users can use a demo login with full access to the site rather than creating a new account
 - When signing up, users will be asked to provide information to populate their profile (avatar and bio) that can be edited at a later time
 - If an invalid input is provided at any point in the sign up or log in process, appropriate error messages will be displayed. These will be cleared on navigating away from the form's page.
-- Users cannot use certain features without logging in (creating or deleting chirps, replies, likes, and follows, editing their own chirps and replies, feed of followed users)
-- Users can make searches and view an "explore" page, individual user profiles, and specific chirps without logging in.
+- Users cannot use most features without logging in (can only sign up or log in)
 ## 3. Accounts, Workspaces & Boards (2 days)
 - Accounts are organizations
 - The workspace navbar can be expanded and collapsed using a expand/collapse button
