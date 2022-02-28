@@ -55,7 +55,6 @@ humpday.com is a clone of monday.com, a work management software. After initial 
             - Clicking on conversation opens the item page's Updates view
     - Person
         - Clicking here opens a search bar to find other users by names, roles, or teams
-        - Users may also choose to invite a new member by email
     - Date
         - Clicking here opens a calendar for user to select a due date
         - Users may optionally select a time
@@ -115,6 +114,9 @@ humpday.com is a clone of monday.com, a work management software. After initial 
 - Sort allows user to sort by one or more columns in ascending or descending order
 ## 7. Production README (0.5 days)
 ## Bonuses
+- Joining accounts
+    - Account owners can invite people to join the account via email address
+    - At User signup, a User can only join an account if the email provided has been invited by Account owner
 - Item Show Page
     - Each item has its own page
     - The page opens on top of the board
