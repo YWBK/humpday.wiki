@@ -29,17 +29,6 @@ humpday.com is a clone of monday.com, a work management software. After initial 
         - User can click the name to rename the board
     - An unselected star the User can use to favorite a board
     - A Main Table
-- User can add views to the board
-- Board owners have full permissions to boards
-- Board owners can define permissions for other users of their boards
-    - 1 - Write updates only
-        - Write updates
-    - 2 - Edit content only in items assigned to them in the Person column(s)
-        - Edit content in assigned items only & the aforementioned permission
-    - 3 - Edit content
-        - Add/Move/Delete items & the aforementioned permissions
-    - 4 - Edit everything
-        - Add/Move/Delete Groups & Columns & the aforementioned permissions
 ## 4. Tables & Groups (3 days)
 - At the top of the table there is an Add button where User can add item, column, or group
 - The default table headers are:
@@ -114,9 +103,20 @@ humpday.com is a clone of monday.com, a work management software. After initial 
 - Sort allows user to sort by one or more columns in ascending or descending order
 ## 7. Production README (0.5 days)
 ## Bonuses
-- Joining accounts
-    - Account owners can invite people to join the account via email address
-    - At User signup, a User can only join an account if the email provided has been invited by Account owner
+- Permissions
+    - Joining accounts
+        - Account owners can invite people to join the account via email address
+        - At User signup, a User can only join an account if the email provided has been invited by Account owner
+    - Board owners have full permissions to boards
+    - Board owners can define permissions for other users of their boards
+        - 1 - Write updates only
+            - Write updates
+        - 2 - Edit content only in items assigned to them in the Person column(s)
+            - Edit content in assigned items only & the aforementioned permission
+        - 3 - Edit content
+            - Add/Move/Delete items & the aforementioned permissions
+        - 4 - Edit everything
+            - Add/Move/Delete Groups & Columns & the aforementioned permissions
 - Item Show Page
     - Each item has its own page
     - The page opens on top of the board
