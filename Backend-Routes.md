@@ -28,20 +28,20 @@
 
 ### `boards`
 - `POST /api/boards` - workspace member may create new board
-- `PATCH /api/boards/:id` - board owner or board member may edit board in accordance with board permissions
+- `PATCH /api/boards/:id` - board member may edit board
 - `DELETE /api/boards/:id` - board owner may delete board
 
 ### `columns`
-- `POST /api/columns` - board owner or board member may create column in accordance with board permissions
-- `PATCH /api/columns/:id` - board owner or board member may edit column in accordance with board permissions
-- `DELETE /api/columns/:id` - board owner or board member may delete column in accordance with board permissions
+- `POST /api/columns` - board member may create column
+- `PATCH /api/columns/:id` - board member may edit column
+- `DELETE /api/columns/:id` - board member may delete column
 
 ### `groups`
-- `POST /api/groups` - board owner or board member may create group in accordance with board permissions
-- `PATCH /api/groups/:id` - board owner or board member may edit group in accordance with board permissions
-- `DELETE /api/groups/:id` - board owner or board member may delete group in accordance with board permissions
+- `POST /api/groups` - board member may create group
+- `PATCH /api/groups/:id` - board member may edit group
+- `DELETE /api/groups/:id` - board member may delete group
 
 ### `items`
-- `POST /api/items` - board owner or board member may create item in accordance with board permissions
-- `PATCH /api/items/:id` - board owner or board member may edit item in accordance with board permissions
-- `DELETE /api/items/:id` - board owner or board member may delete item in accordance with board permissions
+- `POST /api/items` - board member may create item
+- `PATCH /api/items/:id` - board member may edit item
+- `DELETE /api/items/:id` - board member may delete item
